@@ -1,0 +1,1 @@
+This page details the grammar and functionality decided for sIMPle.
