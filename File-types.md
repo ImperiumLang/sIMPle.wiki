@@ -2,7 +2,7 @@
 
 There are two file types:
 
-```
+```txt
 file.simp
 file.himp
 ```

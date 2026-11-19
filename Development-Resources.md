@@ -9,3 +9,5 @@
 [Chad documentation](https://blogs.mtdv.me/rustup-documentation)
 
 ## Compiler
+
+### Lexical Analysis
