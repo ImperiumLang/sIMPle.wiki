@@ -1,13 +1,13 @@
 ## Getting Started
 
-- [[Home]]
+- ### [[Home]]
 
 ## Language & Files
 
-- [[Grammar]]
-- [[File-Types]]
+- ### [[Grammar]]
+- ### [[File-Types]]
 
 ## Development Resources
 
-- [[Development-Resources]]
-- [[Initial-Development]]
+- ### [[Development-Resources]]
+- ### [[Initial-Development]]
