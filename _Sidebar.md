@@ -1,5 +1,13 @@
-- [Home](Home)
-    - [Grammar](Grammar)
-    - [File-Types](File-types)
-- [Development-Resources](Development-Resources)
-    - [Initial-Development](Initial-Development)
+## Getting Started
+
+- [[Home]]
+
+## Language & Files
+
+- [[Grammar]]
+- [[File-Types]]
+
+## Development Resources
+
+- [[Development-Resources]]
+- [[Initial-Development]]
