@@ -8,20 +8,15 @@ We define the following tokens (WIP)
 | INTEGER_LITERAL | \[0-9\]+ | 123, 0, 42 |
 | FLOAT_LITERAL | \[0-9\]+\.\[0-9\]+ | 3.14, 0.0, 100.5 |
 | STRING_LITERAL | "\[^"\]\*" | "hello, world", "" |
-| KEYWORD_ARTIFACT | artifact | artifact: executable; |
-| KEYWORD_MODULE | module | module my_app; |
 | KEYWORD_IMPORT | import | import std.io; |
 | KEYWORD_EXPORT | export | export fn my_func() -> void {} |
-| KEYWORD_FN | fn | fn main() -> i32 {} |
-| KEYWORD_STRUCT | struct | struct Point { x: f64, y: f64 } |
-| KEYWORD_CLASS | class | class Shape {...} |
-| KEYWORD_SHARED | shared | let p: shared\<i32\> =...; |
-| KEYWORD_UNSAFE | unsafe | unsafe {...} |
-| KEYWORD_MUT | mut | let mut x: i32 = 5; |
-| KEYWORD_LET | let | let x: i32 = 5; |
+| KEYWORD_FN | fn | fn main(): int64 {} |
+| KEYWORD_SHARED | shared | shared\<int64\> p =...; |
+| KEYWORD_UNSAFE | unique | unique<\int64\> p = ...; |
+| KEYWORD_MUT | mut | mut int64 x = 5; |
+| KEYWORD_DECL | type | int64 x = 5; |
 | KEYWORD_IF | if | if (condition) {...} |
 | KEYWORD_ELSE | else | else {...} |
-| KEYWORD_FOR | for | for item in collection {...} |
 | KEYWORD_WHILE | while | while (condition) {...} |
 | KEYWORD_RETURN | return | return 0; |
 | OPERATOR_PLUS | \+ | a + b |
