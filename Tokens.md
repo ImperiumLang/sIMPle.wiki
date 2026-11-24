@@ -14,7 +14,6 @@ We define the following tokens (WIP)
 | KEYWORD_SHARED | shared | shared\<int64\> p =...; |
 | KEYWORD_UNSAFE | unique | unique<\int64\> p = ...; |
 | KEYWORD_MUT | mut | mut int64 x = 5; |
-| KEYWORD_DECL | type | int64 x = 5; |
 | KEYWORD_IF | if | if (condition) {...} |
 | KEYWORD_ELSE | else | else {...} |
 | KEYWORD_WHILE | while | while (condition) {...} |
